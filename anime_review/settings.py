@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-fz(*nj(%x8qftwuw&o#$57!7jr!=6xl4&nu8!p(uv=f76#e*$0
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['anime-review-api-1.onrender.com']
 
 
 # Application definition
