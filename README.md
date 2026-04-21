@@ -1,6 +1,12 @@
 # Anime-Review-API
 A django REST API for reviewing anime series and movies
 
+# Link
+https://anime-review-api-1.onrender.com/reviews/
+
+# Problem
+I forgot my logins 
+
 # 🌸 Anime Reviews API
 
 An API built with **Django REST Framework** that allows users to create, read, update, and delete anime reviews.  
